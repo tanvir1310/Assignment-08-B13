@@ -1,48 +1,32 @@
 [
-  
   {
     "id": 1,
-    "name": "Sci-Fi",
-    "slug": "scifi"
+    "name": "Sunglasses",
+    "slug": "sunglasses"
   },
   {
     "id": 2,
-    "name": "Pixel Art",
-    "slug": "pixel-art"
+    "name": "Summer Outfits",
+    "slug": "summer-outfits"
   },
   {
     "id": 3,
-    "name": "Fantasy",
-    "slug": "fantasy"
+    "name": "Skincare",
+    "slug": "skincare"
   },
   {
     "id": 4,
-    "name": "Cyberpunk",
-    "slug": "cyberpunk"
+    "name": "Beach Accessories",
+    "slug": "beach-accessories"
   },
   {
     "id": 5,
-    "name": "Surreal",
-    "slug": "surreal"
+    "name": "Footwear",
+    "slug": "footwear"
   },
   {
     "id": 6,
-    "name": "Vaporwave",
-    "slug": "vaporwave"
-  },
-  {
-    "id": 7,
-    "name": "Realistic",
-    "slug": "realistic"
-  },
-  {
-    "id": 8,
-    "name": "Minimal",
-    "slug": "minimal"
-  },
-  {
-    "id": 9,
-    "name": "Steampunk",
-    "slug": "steampunk"
+    "name": "Hydration Essentials",
+    "slug": "hydration-essentials"
   }
 ]
